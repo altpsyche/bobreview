@@ -25,7 +25,7 @@ The scaffolder creates working plugins. Run `bobreview plugins create my-plugin`
 
 ```bash
 # Install
-git clone https://github.com/DiggingNebula8/bobreview.git
+git clone https://github.com/altpsyche/bobreview.git
 cd bobreview
 pip install .
 

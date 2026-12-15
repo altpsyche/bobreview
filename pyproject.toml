@@ -39,10 +39,10 @@ dev = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/DiggingNebula8/bobreview"
-Documentation = "https://github.com/DiggingNebula8/bobreview/blob/main/README.md"
-Repository = "https://github.com/DiggingNebula8/bobreview"
-"Bug Tracker" = "https://github.com/DiggingNebula8/bobreview/issues"
+Homepage = "https://github.com/altpsyche/bobreview"
+Documentation = "https://github.com/altpsyche/bobreview/blob/main/README.md"
+Repository = "https://github.com/altpsyche/bobreview"
+"Bug Tracker" = "https://github.com/altpsyche/bobreview/issues"
 
 [project.scripts]
 bobreview = "bobreview.cli:main"
